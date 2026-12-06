@@ -14,17 +14,6 @@ const router = Router();
 router.post("/products",verifyToken,authorizeRole("admin"),uploadFile,createProduct,
 );
 router.get("/products", verifyToken, getProducts);
-router.put(
-  "/products/:id",
-  verifyToken,
-  authorizeRole("admin"),
-  uploadFile,
-  updateProduct,
-);
-router.delete(
-  "/products/:id",
-  verifyToken,
-  authorizeRole("admin"),
-  deleteProduct,
-);
+router.put("/products/:id",verifyToken,authorizeRole("admin"),uploadFile,updateProduct,);
+router.delete("/products/:id",verifyToken,authorizeRole("admin"),deleteProduct,);
 export default router;

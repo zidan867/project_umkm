@@ -19,6 +19,9 @@ app.use("/api", cartRoutes);
 app.use("/api", userRoutes);
 app.use("/api", productRoutes);
 app.use("/api", ordersRoutes);
+app.get("/", (req, res) => {
+  res.json({ message: "API UMKM berjalan" });
+});
 
 app.listen(PORT, () => {
   console.log(`Server berjalan di http://localhost:${PORT}`);
